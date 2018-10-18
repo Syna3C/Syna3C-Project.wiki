@@ -1,0 +1,13 @@
+Syna3C is a nascent, open source nonprofit web-based platform facilitating humanitarian relief efforts. The specific focus is on the ground logistics coordination among vested parties, including organizers, volunteers, supporters and those in need of help. Initially focused on disaster recovery, Syna3C may also be useful for a wide variety of humanitarian causes.
+
+Functionality for the alpha will include:
+* The ability for organizers to post events (e.g., a hurricane relief effort) sub-events (e.g., a food distribution point), and requests for resources related to those events (e.g., volunteers, transport, medical supplies, food, etc.) as well as to note when resource requests are filled or no longer required.
+* The ability for volunteers to offer or request resources, both to organizers (e.g., a volunteer with medical training is willing to give 20 hours at a first aid tent) and to one another (e.g., a rideshare en route from one location to another).
+* The ability for supporters to offer resources, even if not directly volunteering (e.g., a supporter offers 2 bedrooms and a couch for 5 people to stay 200 miles from the hurricane relief effort for up to two weeks; this offer is made available to volunteers en route to or from the relief effort and to those who evacuated).
+* The ability for those in need to post requests for specific resources (e.g., there's no running water in a neighborhood & they've exhausted drinking water supplies, or there's a person with diabetes at this storm shelter running low on insulin).
+
+Later planned features include:
+* The ability for volunteers, supporters, and those in need to notify organizers of on the ground situations (e.g., downed power lines, blocked roads, people in imminent danger), and for organizers to disseminate the information to those in proximity to help remedy the situation.
+* The ability for registered users to communicate via a private messaging system so that volunteers, supporters and those in need of help don't need to risk posting potentially sensitive information on a public forum.
+* The ability for resource requests and offers to cross post to other relief events in proximity. Example:
+   * A box truck is 3/4 full of food to be transported from Town A to Town C, while another organization needs medical supplies transported to Town B halfway between Towns A and C. The organizer(s) of the second organization are notified that this truck has space available and are invited to contact the volunteer with the truck to coordinate transportation.
